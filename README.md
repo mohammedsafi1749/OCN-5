@@ -56,7 +56,9 @@ Summarize findings of the experiment.
 
 ---
 ## Python Code
-```
+
+```py
+
 import numpy as np
 import matplotlib.pyplot as plt
 lambda_nm = 1550
